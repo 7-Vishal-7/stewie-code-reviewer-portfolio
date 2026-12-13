@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+.env
+*.pyc
+*.mp3
+*.wav
+review-audio/
